@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key HTTP Concepts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation shared across all six pages -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="history.html">HTTP History</a>
+            <a href="security.html">HTTP vs HTTPS</a>
+            <a href="concepts.html">Key Concepts</a>
+            <a href="references.html">References</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Key Concepts of HTTP</h1>
+
+        <p>
+            Understanding HTTP involves learning how browsers
+            communicate with servers and how the protocol
+            has changed over time. Below are six important
+            concepts related to HTTP.
+        </p>
+
+        <!-- Each concept uses the same CSS class -->
+        <section class="concept-card">
+            <h2>1. Client-Server Communication</h2>
+            <p>
+                HTTP follows a client-server model. A client,
+                such as a web browser, sends a request to a
+                server. The server processes the request and
+                sends back a response containing the requested
+                resource or information about the result.
+            </p>
+        </section>
+
+        <section class="concept-card">
+            <h2>2. HTTP Requests and Responses</h2>
+            <p>
+                An HTTP request is sent when a browser needs
+                information from a server. The server then
+                returns an HTTP response. This exchange is
+                how browsers retrieve webpages and other
+                resources.
+            </p>
+        </section>
+
+        <section class="concept-card">
+            <h2>3. HTTP Status Codes</h2>
+            <p>
+                Status codes indicate the result of an HTTP
+                request. They are grouped into categories:
+                1xx for informational responses, 2xx for
+                successful requests, 3xx for redirection,
+                4xx for client errors, and 5xx for server
+                errors.
+            </p>
+        </section>
+
+        <section class="concept-card">
+            <h2>4. Persistent Connections</h2>
+            <p>
+                HTTP/1.1 introduced persistent connections
+                as the default behavior. This allows multiple
+                requests and responses to use the same
+                connection instead of creating a new one
+                for every request.
+            </p>
+        </section>
+
+        <section class="concept-card">
+            <h2>5. Multiplexing</h2>
+            <p>
+                HTTP/2 introduced multiplexing, which allows
+                multiple requests and responses to be handled
+                over a single connection at the same time.
+                This improves efficiency when loading
+                websites with many resources.
+            </p>
+        </section>
+
+        <section class="concept-card">
+            <h2>6. TLS Encryption</h2>
+            <p>
+                TLS, or Transport Layer Security, is used
+                by HTTPS to protect information exchanged
+                between a browser and a server. It helps
+                prevent information from being read or
+                modified while traveling across a network.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Created for IT 3203.
+            <a href="https://ksuweb.github.io/IT3203/">
+                Course Website
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

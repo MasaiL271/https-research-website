@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP vs HTTPS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main navigation used on every page -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="history.html">HTTP History</a>
+            <a href="security.html">HTTP vs HTTPS</a>
+            <a href="concepts.html">Key Concepts</a>
+            <a href="references.html">References</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>HTTP vs HTTPS</h1>
+
+        <p>
+            HTTP and HTTPS are both used for communication
+            between web browsers and servers. However,
+            HTTPS adds security features that help protect
+            information while it travels across a network.
+        </p>
+
+        <h2>What Is HTTP?</h2>
+
+        <p>
+            HTTP stands for Hypertext Transfer Protocol.
+            It allows browsers to request resources from
+            web servers and receive responses. When HTTP
+            is used without encryption, information can
+            potentially be intercepted or modified.
+        </p>
+
+        <h2>What Is HTTPS?</h2>
+
+        <p>
+            HTTPS stands for Hypertext Transfer Protocol
+            Secure. It uses TLS (Transport Layer Security)
+            to encrypt communication between a browser
+            and a server. This helps protect sensitive
+            information and verify the server's identity.
+        </p>
+
+        <h2>HTTP and HTTPS Comparison</h2>
+
+        <!-- Comparison table from the research presentation -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>HTTP</th>
+                    <th>HTTPS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Encryption</td>
+                    <td>No encryption by default</td>
+                    <td>Uses TLS encryption</td>
+                </tr>
+                <tr>
+                    <td>Default Port</td>
+                    <td>80</td>
+                    <td>443</td>
+                </tr>
+                <tr>
+                    <td>Security</td>
+                    <td>Traffic can be intercepted</td>
+                    <td>Protects data in transit</td>
+                </tr>
+                <tr>
+                    <td>URL Prefix</td>
+                    <td>http://</td>
+                    <td>https://</td>
+                </tr>
+                <tr>
+                    <td>Typical Usage</td>
+                    <td>Unencrypted web communication</td>
+                    <td>Secure websites and applications</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Why HTTPS Matters</h2>
+
+        <p>
+            HTTPS is especially important for websites
+            that handle passwords, payment information,
+            or personal data. TLS helps prevent attackers
+            from reading or changing information while
+            it is being transmitted.
+        </p>
+
+        <h2>Is HTTPS Completely Secure?</h2>
+
+        <p>
+            Although HTTPS protects data during transmission,
+            it does not guarantee that a website itself is
+            trustworthy. Users should still be cautious
+            about suspicious links and websites.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>
+            Created for IT 3203.
+            <a href="https://ksuweb.github.io/IT3203/">
+                Course Website
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

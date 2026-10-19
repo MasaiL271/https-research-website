@@ -1,0 +1,144 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #243247;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+header {
+    background-color: #142d4e;
+    padding: 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+/* Navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect for navigation links */
+nav a:hover {
+    color: #69c5ff;
+    text-decoration: underline;
+}
+
+/* Main content area */
+main {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #d8e1eb;
+    border-radius: 10px;
+}
+
+/* Page headings */
+h1 {
+    color: #142d4e;
+    font-size: 32px;
+}
+
+h2 {
+    color: #2165a3;
+    border-bottom: 2px solid #d8e1eb;
+    padding-bottom: 8px;
+}
+
+/* Regular content links */
+main a {
+    color: #1765a3;
+}
+
+main a:hover {
+    color: #0c3d6a;
+}
+
+/* Table of contents spacing */
+li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer a {
+    color: #9edcff;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 600px) {
+    main {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+/* HTTP version comparison table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #cbd5e1;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #142d4e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eef4fa;
+}
+
+/* Class selector for key concept sections */
+.concept-card {
+    background-color: #f4f7fb;
+    border: 1px solid #d8e1eb;
+    border-left: 5px solid #2165a3;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Headings inside concept cards */
+.concept-card h2 {
+    margin-top: 0;
+}
+
+/* HTTP diagram styling */
+.http-image {
+    display: block;
+    width: 70%;
+    max-width: 650px;
+    height: auto;
+    margin: 20px auto;
+    border: 1px solid #d8e1eb;
+    border-radius: 8px;
+}
