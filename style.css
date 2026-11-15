@@ -142,3 +142,117 @@ tr:nth-child(even) {
     border: 1px solid #d8e1eb;
     border-radius: 8px;
 }
+
+/* Quiz question cards */
+#quizForm fieldset {
+    background-color: #f4f7fb;
+    border: 1px solid #d8e1eb;
+    border-left: 5px solid #2165a3;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Question numbers */
+#quizForm legend {
+    color: #142d4e;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* Question text */
+#quizForm p {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Multiple choice and checkbox answers */
+#quizForm label {
+    display: block;
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: white;
+    border: 1px solid #d8e1eb;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Highlight answers when hovering */
+#quizForm label:hover {
+    background-color: #e5f2ff;
+}
+
+/* Text answer boxes */
+#quizForm input[type="text"] {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Radio buttons and checkboxes */
+#quizForm input[type="radio"],
+#quizForm input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: #2165a3;
+}
+
+/* Quiz buttons */
+#quizForm button {
+    background-color: #2165a3;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px 10px 10px 0;
+}
+
+/* Button hover effects */
+#quizForm button:hover {
+    background-color: #142d4e;
+}
+
+/* Retake quiz button */
+#resetBtn {
+    background-color: #64748b !important;
+}
+
+/* Timer */
+#timer {
+    color: #2165a3;
+    font-weight: bold;
+}
+
+/* Quiz results */
+#results {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f4f7fb;
+    border-radius: 8px;
+    border-left: 5px solid #2165a3;
+}
+
+/* Hide results when empty */
+#results:empty {
+    display: none;
+}
+
+/* Quiz layout on mobile */
+@media (max-width: 600px) {
+    #quizForm fieldset {
+        padding: 15px;
+    }
+
+    #quizForm button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}

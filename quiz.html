@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP & HTTPS Knowledge Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation menu -->
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="history.html">HTTP History</a>
+            <a href="security.html">HTTP vs HTTPS</a>
+            <a href="concepts.html">Key Concepts</a>
+            <a href="references.html">References</a>
+            <a href="about.html">About</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>HTTP & HTTPS Knowledge Quiz</h1>
+
+        <p>
+            Test your knowledge of HTTP, HTTPS, and web security!
+            You will have 10 minutes to complete six questions.
+        </p>
+
+        <h2>Time Remaining: <span id="timer">10:00</span></h2>
+
+        
+<form id="quizForm">
+
+    <!-- Question 1: Fill in the blank -->
+    <fieldset>
+        <legend>Question 1</legend>
+        <p>What does HTTP stand for?</p>
+        <input type="text" id="q1" name="q1"
+               placeholder="Enter your answer">
+    </fieldset>
+
+    <!-- Question 2: Fill in the blank -->
+    <fieldset>
+        <legend>Question 2</legend>
+        <p>What is the default port number for HTTPS?</p>
+        <input type="text" id="q2" name="q2"
+               placeholder="Enter port number">
+    </fieldset>
+
+    <!-- Question 3: Multiple choice -->
+    <fieldset>
+        <legend>Question 3</legend>
+        <p>Which protocol encrypts data during transmission?</p>
+
+        <label><input type="radio" name="q3" value="HTTP"> HTTP</label>
+        <label><input type="radio" name="q3" value="HTTPS"> HTTPS</label>
+        <label><input type="radio" name="q3" value="FTP"> FTP</label>
+    </fieldset>
+
+    <!-- Question 4: Multiple choice -->
+    <fieldset>
+        <legend>Question 4</legend>
+        <p>What is the default port for HTTP?</p>
+
+        <label><input type="radio" name="q4" value="21"> 21</label>
+        <label><input type="radio" name="q4" value="80"> 80</label>
+        <label><input type="radio" name="q4" value="443"> 443</label>
+    </fieldset>
+
+    <!-- Question 5: Multiple choice -->
+    <fieldset>
+        <legend>Question 5</legend>
+        <p>What does HTTPS use to secure communication?</p>
+
+        <label><input type="radio" name="q5" value="TLS"> TLS</label>
+        <label><input type="radio" name="q5" value="HTML"> HTML</label>
+        <label><input type="radio" name="q5" value="CSS"> CSS</label>
+    </fieldset>
+
+    <!-- Question 6: Multiple selection -->
+    <fieldset>
+        <legend>Question 6</legend>
+        <p>Select all benefits of HTTPS:</p>
+
+        <label><input type="checkbox" name="q6" value="encryption"> Encryption</label>
+        <label><input type="checkbox" name="q6" value="authentication"> Authentication</label>
+        <label><input type="checkbox" name="q6" value="integrity"> Data Integrity</label>
+        <label><input type="checkbox" name="q6" value="speed"> Guaranteed Faster Internet</label>
+    </fieldset>
+
+    <!-- Quiz controls -->
+    <button type="submit">Submit Quiz</button>
+    <button type="reset" id="resetBtn">Retake Quiz</button>
+
+</form>
+
+
+        <!-- Quiz results will appear here -->
+        <section id="results"></section>
+    </main>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
