@@ -1,6 +1,21 @@
 const quizForm = document.getElementById("quizForm");
 const results = document.getElementById("results");
 
+
+function escapeHTML(value) {
+    return value.replace(/[&<>"']/g, function(char) {
+        const characters = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        };
+
+        return characters[char];
+    });
+}
+
 // Correct answers for all six questions
 const correctAnswers = {
     q1: "hypertext transfer protocol",
@@ -42,9 +57,14 @@ inputs.forEach(function(input) {
             score++;
         }
 
+        
         feedback += `<p style="color: ${correct ? 'green' : 'red'}">
-            Question ${i}: ${correct ? 'Correct' : 'Incorrect'}
-        </p>`;
+            Question ${i}: ${correct ? 'Correct' : 'Incorrect'} 
+            (${correct ? 1 : 0}/1 point)<br>
+            Your Answer: ${escapeHTML(answer) || "No answer"}<br>
+            Correct Answer: ${escapeHTML(correctAnswers[question])}
+</p>`;
+
     }
 
     // Grade questions 3, 4, and 5
@@ -63,8 +83,11 @@ inputs.forEach(function(input) {
         }
 
         feedback += `<p style="color: ${correct ? 'green' : 'red'}">
-            Question ${i}: ${correct ? 'Correct' : 'Incorrect'}
-        </p>`;
+            Question ${i}: ${correct ? 'Correct' : 'Incorrect'} 
+            (${correct ? 1 : 0}/1 point)<br>
+            Your Answer: ${answer || "No answer"}<br>
+            Correct Answer: ${correctAnswers[question]}
+</p>`;
     }
 
     // Grade question 6 (multiple selection)
@@ -80,21 +103,39 @@ inputs.forEach(function(input) {
     }
 
     feedback += `<p style="color: ${correct ? 'green' : 'red'}">
-        Question 6: ${correct ? 'Correct' : 'Incorrect'}
+        Question 6: ${correct ? 'Correct' : 'Incorrect'} 
+        (${correct ? 1 : 0}/1 point)<br>
+        Your Answer: ${selectedAnswers.join(", ") || "No answer"}<br>
+        Correct Answer: ${correctAnswers.q6.join(", ")}
     </p>`;
 
     // Display final score
     let percentage = (score / 6) * 100;
     let passed = percentage >= 70;
+    // Calculate how long the quiz took
+    let timeUsed = 600 - timeLeft;
 
+    let minutesUsed = Math.floor(timeUsed / 60);
+    let secondsUsed = timeUsed % 60;
+
+    let timeTaken = `${minutesUsed} minute(s) and ${secondsUsed} second(s)`;
+
+    
     results.innerHTML = `
         <h2>Quiz Results</h2>
+
         <h3>Score: ${score}/6 (${percentage.toFixed(1)}%)</h3>
+
         <h3 style="color: ${passed ? 'green' : 'red'}">
             ${passed ? 'PASS' : 'FAIL'}
         </h3>
+
+        <p><strong>Time Taken:</strong> ${timeTaken}</p>
+
+        <h3>Question Breakdown</h3>
         ${feedback}
-    `;
+`;
+
 });
 
 let timeLeft = 600; // 600 seconds = 10 minutes
