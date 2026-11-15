@@ -97,7 +97,7 @@ inputs.forEach(function(input) {
     `;
 });
 
-let timeLeft = 10; // 600 seconds = 10 minutes
+let timeLeft = 600; // 600 seconds = 10 minutes
 let quizSubmitted = false;
 
 const timerDisplay = document.getElementById("timer");
