@@ -166,13 +166,14 @@ let countdown = setInterval(function() {
 const resetBtn = document.getElementById("resetBtn");
 
 // Unlock all answers for another attempt
-const inputs = quizForm.querySelectorAll("input");
-
-inputs.forEach(function(input) {
-    input.disabled = false;
-});
-
 resetBtn.addEventListener("click", function() {
+
+    // Unlock all answers for another attempt
+    const inputs = quizForm.querySelectorAll("input");
+
+    inputs.forEach(function(input) {
+        input.disabled = false;
+    });
 
     // Reset quiz status
     quizSubmitted = false;
